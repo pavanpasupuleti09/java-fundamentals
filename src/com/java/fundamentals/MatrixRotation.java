@@ -7,7 +7,7 @@ public class MatrixRotation {
 
         Scanner sc = new Scanner(System.in);
 
-        System.out.print("Enter matrix size: ");
+        System.out.print("Enter Matrix Size: ");
         int n = sc.nextInt();
 
         int[][] arr = new int[n][n];
