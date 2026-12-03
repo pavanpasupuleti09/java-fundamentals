@@ -32,7 +32,7 @@ public class FirstNonRepeatingCharacter {
         }
 
         if (!found) {
-            System.out.println("no non-repeating character found");
+            System.out.println("no Non-repeating character found");
         }
 
         sc.close();
