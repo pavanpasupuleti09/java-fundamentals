@@ -7,7 +7,7 @@ public class StringCompression {
 
         Scanner sc = new Scanner(System.in);
 
-        System.out.print("Enter a string: ");
+        System.out.print("enter a string: ");
         String str = sc.nextLine();
 
         StringBuilder result = new StringBuilder();
